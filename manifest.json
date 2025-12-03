@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "小红书评论抓取助手",
+  "version": "1.1",
+  "description": "抓取小红书帖子评论并导出CSV",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "抓取评论",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.xiaohongshu.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
